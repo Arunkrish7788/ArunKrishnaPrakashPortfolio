@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eef3fb"/>
+      <stop offset="100%" stop-color="#dfe7f5"/>
+    </linearGradient>
+    <linearGradient id="cyanPink" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="coralGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fb7185"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+    <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bgGrad)"/>
+  <rect width="1280" height="72" fill="#ffffff"/>
+  <text x="42" y="45" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="800" fill="#2563eb">Performance Panel</text>
+  <text x="640" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" fill="#cbd5e1">Dashboard</text><text x="738" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" fill="#cbd5e1">Attendance</text><text x="844" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" fill="#cbd5e1">Tasks</text><text x="910" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#38bdf8">Analytics</text><text x="1008" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" fill="#cbd5e1">Reports</text>
+  
+    <text x="90" y="132" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="800" fill="#0f172a">Performance Analytics &amp; Score Trends</text>
+    <text x="90" y="162" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#475569">Python-Driven Performance Scoring Across Weekly Sprints</text>
+
+    <rect x="90" y="200" width="660" height="450" rx="20" fill="#ffffff" filter="url(#cardShadow)"/>
+    <text x="125" y="245" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a">Weekly Intern Performance Index</text>
+    <line x1="140" y1="570" x2="700" y2="570" stroke="#cbd5e1" stroke-width="2"/>
+    <rect x="175" y="410" width="54" height="160" rx="8" fill="url(#cyanPink)"/>
+    <rect x="265" y="365" width="54" height="205" rx="8" fill="url(#purpleGrad)"/>
+    <rect x="355" y="340" width="54" height="230" rx="8" fill="url(#greenGrad)"/>
+    <rect x="445" y="310" width="54" height="260" rx="8" fill="url(#amberGrad)"/>
+    <rect x="535" y="290" width="54" height="280" rx="8" fill="url(#cyanPink)"/>
+    <rect x="625" y="275" width="54" height="295" rx="8" fill="url(#greenGrad)"/>
+    <text x="184" y="598" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#64748b">W1</text>
+    <text x="274" y="598" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#64748b">W2</text>
+    <text x="364" y="598" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#64748b">W3</text>
+    <text x="454" y="598" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#64748b">W4</text>
+    <text x="544" y="598" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#64748b">W5</text>
+    <text x="634" y="598" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#64748b">W6</text>
+
+    <rect x="780" y="200" width="410" height="450" rx="20" fill="#ffffff" filter="url(#cardShadow)"/>
+    <text x="815" y="245" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a">Evaluation Breakdown</text>
+    <circle cx="985" cy="390" r="95" fill="none" stroke="#e2e8f0" stroke-width="26"/>
+    <circle cx="985" cy="390" r="95" fill="none" stroke="#22d3ee" stroke-width="26" stroke-dasharray="430 600" stroke-linecap="round"/>
+    <text x="945" y="398" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="800" fill="#0f172a">91.4%</text>
+    <text x="835" y="545" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#334155">• Task Completion Weight: 40%</text>
+    <text x="835" y="575" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#334155">• Technical Quality Weight: 35%</text>
+    <text x="835" y="605" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#334155">• Attendance &amp; Teamwork: 25%</text>
+    
+</svg>

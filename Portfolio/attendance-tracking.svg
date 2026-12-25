@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eef3fb"/>
+      <stop offset="100%" stop-color="#dfe7f5"/>
+    </linearGradient>
+    <linearGradient id="cyanPink" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="coralGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fb7185"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+    <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bgGrad)"/>
+  <rect width="1280" height="72" fill="#ffffff"/>
+  <text x="42" y="45" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="800" fill="#2563eb">Performance Panel</text>
+  <text x="640" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" fill="#cbd5e1">Dashboard</text><text x="738" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#38bdf8">Attendance</text><text x="844" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" fill="#cbd5e1">Tasks</text><text x="910" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" fill="#cbd5e1">Analytics</text><text x="1008" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" fill="#cbd5e1">Reports</text>
+  
+    <text x="90" y="132" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="800" fill="#0f172a">Intern Attendance &amp; Activity Monitor</text>
+    <text x="90" y="162" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#475569">Daily Check-In Status, Punctuality Rate, and Leave Approvals</text>
+
+    <rect x="90" y="195" width="255" height="120" rx="16" fill="url(#greenGrad)" filter="url(#cardShadow)"/>
+    <text x="118" y="238" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#ecfdf5">Present Today</text>
+    <text x="118" y="286" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="800" fill="#ffffff">94.5%</text>
+
+    <rect x="375" y="195" width="255" height="120" rx="16" fill="url(#cyanPink)" filter="url(#cardShadow)"/>
+    <text x="403" y="238" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#ecfeff">Active Interns</text>
+    <text x="403" y="286" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="800" fill="#ffffff">24</text>
+
+    <rect x="660" y="195" width="255" height="120" rx="16" fill="url(#amberGrad)" filter="url(#cardShadow)"/>
+    <text x="688" y="238" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#fff7ed">On-Time Rate</text>
+    <text x="688" y="286" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="800" fill="#ffffff">91%</text>
+
+    <rect x="945" y="195" width="245" height="120" rx="16" fill="url(#purpleGrad)" filter="url(#cardShadow)"/>
+    <text x="973" y="238" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#f5f3ff">Leave Requests</text>
+    <text x="973" y="286" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="800" fill="#ffffff">2 Pending</text>
+
+    <rect x="90" y="345" width="1100" height="315" rx="18" fill="#ffffff" filter="url(#cardShadow)"/>
+    <rect x="90" y="345" width="1100" height="54" rx="18" fill="#f1f5f9"/>
+    <text x="125" y="378" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#334155">INTERN NAME</text>
+    <text x="380" y="378" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#334155">DOMAIN</text>
+    <text x="620" y="378" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#334155">CHECK-IN</text>
+    <text x="820" y="378" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#334155">ATTENDANCE</text>
+    <text x="1030" y="378" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#334155">STATUS</text>
+
+    <text x="125" y="438" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#0f172a">Karthik R.</text>
+    <text x="380" y="438" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#475569">Python Backend</text>
+    <text x="620" y="438" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#475569">09:02 AM</text>
+    <text x="820" y="438" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#059669">98%</text>
+    <rect x="1025" y="418" width="95" height="28" rx="14" fill="#dcfce7"/><text x="1048" y="437" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#15803d">Present</text>
+
+    <line x1="120" y1="466" x2="1160" y2="466" stroke="#f1f5f9" stroke-width="2"/>
+    <text x="125" y="505" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#0f172a">Priya S.</text>
+    <text x="380" y="505" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#475569">React Frontend</text>
+    <text x="620" y="505" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#475569">09:08 AM</text>
+    <text x="820" y="505" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#059669">95%</text>
+    <rect x="1025" y="485" width="95" height="28" rx="14" fill="#dcfce7"/><text x="1048" y="504" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#15803d">Present</text>
+
+    <line x1="120" y1="533" x2="1160" y2="533" stroke="#f1f5f9" stroke-width="2"/>
+    <text x="125" y="572" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#0f172a">Naveen K.</text>
+    <text x="380" y="572" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#475569">Data Analytics</text>
+    <text x="620" y="572" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#475569">09:20 AM</text>
+    <text x="820" y="572" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#d97706">89%</text>
+    <rect x="1025" y="552" width="95" height="28" rx="14" fill="#fef3c7"/><text x="1055" y="571" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#b45309">Late</text>
+    
+</svg>
