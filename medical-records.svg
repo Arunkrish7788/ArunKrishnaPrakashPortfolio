@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eef3fb"/>
+      <stop offset="100%" stop-color="#dfe7f5"/>
+    </linearGradient>
+    <linearGradient id="cyanPink" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="coralGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fb7185"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+    <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bgGrad)"/>
+  <rect width="1280" height="72" fill="#0f2942"/>
+  <text x="42" y="45" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="800" fill="#38bdf8">MEDI POINT</text>
+  <text x="640" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" fill="#cbd5e1">Portal</text><text x="714" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#38bdf8">Patients</text><text x="804" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" fill="#cbd5e1">Doctors</text><text x="886" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" fill="#cbd5e1">Appointments</text><text x="1008" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" fill="#cbd5e1">Admin</text>
+  
+    <text x="90" y="132" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="800" fill="#0f172a">Digital Patient Medical History &amp; Records</text>
+    <text x="90" y="162" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#475569">Secure Storage of Prescriptions, Diagnoses, Lab Results, and Visit History</text>
+
+    <rect x="90" y="200" width="1100" height="445" rx="20" fill="#ffffff" filter="url(#cardShadow)"/>
+    <rect x="90" y="200" width="1100" height="58" rx="20" fill="#f1f5f9"/>
+    <text x="130" y="236" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#334155">VISIT DATE</text>
+    <text x="310" y="236" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#334155">PATIENT</text>
+    <text x="520" y="236" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#334155">DIAGNOSIS / NOTES</text>
+    <text x="860" y="236" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#334155">DOCTOR</text>
+    <text x="1040" y="236" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#334155">RECORD</text>
+
+    <text x="130" y="305" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#334155">12 Dec 2026</text>
+    <text x="310" y="305" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#0f172a">Meenakshi S.</text>
+    <text x="520" y="305" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#475569">Routine Cardiac Checkup — Normal ECG</text>
+    <text x="860" y="305" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#475569">Dr. Arvind</text>
+    <rect x="1035" y="284" width="110" height="30" rx="15" fill="#e0f2fe"/><text x="1062" y="304" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0369a1">View PDF</text>
+
+    <line x1="125" y1="340" x2="1155" y2="340" stroke="#f1f5f9" stroke-width="2"/>
+    <text x="130" y="390" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#334155">04 Dec 2026</text>
+    <text x="310" y="390" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#0f172a">Suresh V.</text>
+    <text x="520" y="390" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#475569">Annual Blood Panel &amp; Vitamin Screening</text>
+    <text x="860" y="390" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#475569">Dr. Divya</text>
+    <rect x="1035" y="369" width="110" height="30" rx="15" fill="#e0f2fe"/><text x="1062" y="389" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0369a1">View PDF</text>
+
+    <line x1="125" y1="425" x2="1155" y2="425" stroke="#f1f5f9" stroke-width="2"/>
+    <text x="130" y="475" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#334155">26 Nov 2026</text>
+    <text x="310" y="475" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#0f172a">Anitha P.</text>
+    <text x="520" y="475" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#475569">Physiotherapy &amp; Knee Mobility Follow-Up</text>
+    <text x="860" y="475" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#475569">Dr. Rajesh</text>
+    <rect x="1035" y="454" width="110" height="30" rx="15" fill="#e0f2fe"/><text x="1062" y="474" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0369a1">View PDF</text>
+
+    <line x1="125" y1="510" x2="1155" y2="510" stroke="#f1f5f9" stroke-width="2"/>
+    <text x="130" y="560" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#334155">15 Nov 2026</text>
+    <text x="310" y="560" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#0f172a">Meenakshi S.</text>
+    <text x="520" y="560" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#475569">General Wellness Consultation &amp; Rx</text>
+    <text x="860" y="560" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#475569">Dr. Divya</text>
+    <rect x="1035" y="539" width="110" height="30" rx="15" fill="#e0f2fe"/><text x="1062" y="559" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0369a1">View PDF</text>
+    
+</svg>

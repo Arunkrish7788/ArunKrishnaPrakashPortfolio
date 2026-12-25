@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eef3fb"/>
+      <stop offset="100%" stop-color="#dfe7f5"/>
+    </linearGradient>
+    <linearGradient id="cyanPink" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="coralGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fb7185"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+    <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bgGrad)"/>
+  <rect width="1280" height="72" fill="#ffffff"/>
+  <text x="42" y="45" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="800" fill="#2563eb">Performance Panel</text>
+  <text x="640" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" fill="#cbd5e1">Dashboard</text><text x="738" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" fill="#cbd5e1">Attendance</text><text x="844" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" fill="#cbd5e1">Tasks</text><text x="910" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" fill="#cbd5e1">Analytics</text><text x="1008" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#38bdf8">Reports</text>
+  
+    <text x="90" y="132" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="800" fill="#0f172a">Mentor Feedback &amp; Progress Reports</text>
+    <text x="90" y="162" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#475569">Generated Internship Evaluation Summaries for Administrators and Mentors</text>
+
+    <rect x="90" y="200" width="530" height="445" rx="20" fill="#ffffff" filter="url(#cardShadow)"/>
+    <text x="125" y="248" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Final Evaluation Report Card</text>
+    <rect x="125" y="275" width="460" height="90" rx="14" fill="#f8fafc"/>
+    <text x="148" y="308" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Intern: Karthik R. (Batch 2026)</text>
+    <text x="148" y="336" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#475569">Overall Score: 92.6 / 100 • Rating: Outstanding</text>
+    <text x="125" y="405" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Mentor Remarks:</text>
+    <text x="125" y="438" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#334155">• Delivered all assigned Flask API endpoints ahead of deadline.</text>
+    <text x="125" y="468" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#334155">• Demonstrated strong debugging and teamwork skills.</text>
+    <text x="125" y="498" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#334155">• Recommended for full-time software developer placement.</text>
+    <rect x="125" y="555" width="215" height="46" rx="23" fill="url(#cyanPink)"/>
+    <text x="168" y="584" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">Download Report</text>
+
+    <rect x="660" y="200" width="530" height="445" rx="20" fill="#ffffff" filter="url(#cardShadow)"/>
+    <text x="695" y="248" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Top Performing Interns</text>
+    <rect x="695" y="278" width="460" height="74" rx="14" fill="#ecfdf5"/>
+    <text x="720" y="314" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#065f46">1. Karthik R. — 92.6% (Python Backend)</text>
+    <text x="720" y="336" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#047857">8/8 Tasks Completed • 98% Attendance</text>
+    <rect x="695" y="370" width="460" height="74" rx="14" fill="#eff6ff"/>
+    <text x="720" y="406" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e40af">2. Priya S. — 90.4% (React Frontend)</text>
+    <text x="720" y="428" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#1d4ed8">7/8 Tasks Completed • 95% Attendance</text>
+    <rect x="695" y="462" width="460" height="74" rx="14" fill="#f5f3ff"/>
+    <text x="720" y="498" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#5b21b6">3. Naveen K. — 87.8% (Data Analytics)</text>
+    <text x="720" y="520" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#6d28d9">7/8 Tasks Completed • 89% Attendance</text>
+    
+</svg>

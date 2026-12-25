@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eef3fb"/>
+      <stop offset="100%" stop-color="#dfe7f5"/>
+    </linearGradient>
+    <linearGradient id="cyanPink" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="coralGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fb7185"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+    <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bgGrad)"/>
+  <rect width="1280" height="72" fill="#ffffff"/>
+  <text x="42" y="45" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="800" fill="#2563eb">Performance Panel</text>
+  <text x="640" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" fill="#cbd5e1">Dashboard</text><text x="738" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" fill="#cbd5e1">Attendance</text><text x="844" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" fill="#cbd5e1">Tasks</text><text x="910" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#38bdf8">Analytics</text><text x="1008" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" fill="#cbd5e1">Reports</text>
+  
+    <text x="90" y="132" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="800" fill="#0f172a">Technical &amp; Soft Skill Assessment</text>
+    <text x="90" y="162" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#475569">Evaluating Core Competencies Across Engineering and Collaboration Parameters</text>
+
+    <rect x="90" y="200" width="1100" height="450" rx="20" fill="#ffffff" filter="url(#cardShadow)"/>
+    <text x="135" y="255" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Task Completion</text>
+    <rect x="380" y="236" width="660" height="26" rx="13" fill="#f1f5f9"/><rect x="380" y="236" width="610" height="26" rx="13" fill="url(#greenGrad)"/>
+    <text x="1065" y="255" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#059669">93%</text>
+
+    <text x="135" y="325" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Attendance &amp; Punctuality</text>
+    <rect x="380" y="306" width="660" height="26" rx="13" fill="#f1f5f9"/><rect x="380" y="306" width="625" height="26" rx="13" fill="url(#cyanPink)"/>
+    <text x="1065" y="325" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#0284c7">95%</text>
+
+    <text x="135" y="395" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Technical Skills (Python/Web)</text>
+    <rect x="380" y="376" width="660" height="26" rx="13" fill="#f1f5f9"/><rect x="380" y="376" width="590" height="26" rx="13" fill="url(#purpleGrad)"/>
+    <text x="1065" y="395" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#6d28d9">90%</text>
+
+    <text x="135" y="465" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Communication Skills</text>
+    <rect x="380" y="446" width="660" height="26" rx="13" fill="#f1f5f9"/><rect x="380" y="446" width="575" height="26" rx="13" fill="url(#amberGrad)"/>
+    <text x="1065" y="465" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#ea580c">88%</text>
+
+    <text x="135" y="535" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Teamwork &amp; Collaboration</text>
+    <rect x="380" y="516" width="660" height="26" rx="13" fill="#f1f5f9"/><rect x="380" y="516" width="605" height="26" rx="13" fill="url(#greenGrad)"/>
+    <text x="1065" y="535" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#059669">92%</text>
+
+    <text x="135" y="605" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Problem-Solving Ability</text>
+    <rect x="380" y="586" width="660" height="26" rx="13" fill="#f1f5f9"/><rect x="380" y="586" width="585" height="26" rx="13" fill="url(#coralGrad)"/>
+    <text x="1065" y="605" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#e11d48">89%</text>
+    
+</svg>
